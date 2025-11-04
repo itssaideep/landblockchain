@@ -1,0 +1,7 @@
+{
+  "name": "land-registry-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
