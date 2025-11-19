@@ -1,0 +1,40 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\Sai Deep\\Desktop\\somethin\\ganache_deployment\\contracts\\PropertyLedger.sol": {
+      "lastModificationDate": 1763403127024,
+      "contentHash": "312fc4ee121038a84c9ba9a5b14ba780",
+      "sourceName": "contracts/PropertyLedger.sol",
+      "solcConfig": {
+        "version": "0.8.17",
+        "settings": {
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.0"
+      ],
+      "artifacts": [
+        "PropertyLedger"
+      ]
+    }
+  }
+}
